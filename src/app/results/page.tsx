@@ -22,7 +22,7 @@ export default function Results() {
       let aValue = a[sortBy];
       let bValue = b[sortBy];
       
-      if (typeof aValue === 'string') {
+      if (typeof aValue === 'string' && typeof bValue === 'string') {
         aValue = aValue.toLowerCase();
         bValue = bValue.toLowerCase();
       }
