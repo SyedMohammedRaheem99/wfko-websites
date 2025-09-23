@@ -72,7 +72,7 @@ export default function About() {
           <div className="space-y-16">
             <div className="text-center">
               <p className="text-xl text-gray-300 max-w-4xl mx-auto leading-relaxed">
-                Freestyle Kickboxing is not just another martial arts combat sport; it's an energized blend of traditional modern freestyle martial arts. What sets Freestyle Kickboxing apart is its unique Western adaptation of Eastern martial arts, creating a sport that allows everyone to participate, whether you're aiming for high-level tournaments to compete or simply looking to excel in your fitness.
+                Freestyle Kickboxing is not just another martial arts combat sport; it&apos;s an energized blend of traditional modern freestyle martial arts. What sets Freestyle Kickboxing apart is its unique Western adaptation of Eastern martial arts, creating a sport that allows everyone to participate, whether you&apos;re aiming for high-level tournaments to compete or simply looking to excel in your fitness.
               </p>
             </div>
 
@@ -119,13 +119,13 @@ export default function About() {
                 <div>
                   <h4 className="text-lg font-semibold text-primary mb-2">Freestyle Low Kick</h4>
                   <p className="text-gray-300 text-sm">
-                    A fighting discipline that allows Fighters to kick and attack other opponent's thighs, with their shins with Full Power.
+                    A fighting discipline that allows Fighters to kick and attack other opponent&apos;s thighs, with their shins with Full Power.
                   </p>
                 </div>
                 <div>
                   <h4 className="text-lg font-semibold text-primary mb-2">K-1 Rules</h4>
                   <p className="text-gray-300 text-sm">
-                    A fighting discipline that allows fighters to attack with knee strikes and kicks to the opponent's Head, body and legs with Full Power.
+                    A fighting discipline that allows fighters to attack with knee strikes and kicks to the opponent&apos;s Head, body and legs with Full Power.
                   </p>
                 </div>
               </div>

@@ -77,7 +77,7 @@ export default function Results() {
                     : 'text-gray-300 hover:text-primary'
                 }`}
               >
-                Men's Rankings
+                Men&apos;s Rankings
               </button>
               <button
                 onClick={() => setActiveGender('female')}
@@ -87,7 +87,7 @@ export default function Results() {
                     : 'text-gray-300 hover:text-primary'
                 }`}
               >
-                Women's Rankings
+                Women&apos;s Rankings
               </button>
             </div>
 
@@ -310,7 +310,7 @@ export default function Results() {
             Climb the Rankings
           </h2>
           <p className="text-xl text-white/90 mb-8">
-            Compete in WFKO events and earn your place among the world's best
+            Compete in WFKO events and earn your place among the world&apos;s best
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

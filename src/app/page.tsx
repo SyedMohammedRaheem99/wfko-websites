@@ -2,7 +2,6 @@
 
 import React from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
 
 // Import content data
 import disciplinesData from '../../content/disciplines.json';
@@ -43,7 +42,7 @@ export default function Home() {
             Events, Rankings & Membership
           </p>
           <p className="text-lg text-gray-400 mb-10 max-w-2xl mx-auto">
-            Experience the energized blend of traditional and modern freestyle martial arts with WFKO's 9 competitive disciplines.
+            Experience the energized blend of traditional and modern freestyle martial arts with WFKO&apos;s 9 competitive disciplines.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

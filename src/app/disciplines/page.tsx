@@ -118,7 +118,7 @@ export default function Disciplines() {
                 Ring <span className="text-secondary">Sports</span>
               </h2>
               <p className="text-gray-300 mb-6 leading-relaxed">
-                Our three ring sports - Full Contact, Low Kick, and K-1 Rules - represent the most intense and powerful disciplines in freestyle kickboxing. These full-contact sports test fighters' power, technique, and fighting spirit in the ring.
+                Our three ring sports - Full Contact, Low Kick, and K-1 Rules - represent the most intense and powerful disciplines in freestyle kickboxing. These full-contact sports test fighters&apos; power, technique, and fighting spirit in the ring.
               </p>
               <div className="bg-gradient-to-br from-secondary/20 to-primary/20 rounded-lg p-6">
                 <div className="grid grid-cols-3 gap-4 text-center">

@@ -46,7 +46,7 @@ export default function Events() {
     return eventsData.events.find(event => event.date === dateStr);
   };
 
-  const downloadICS = (event: any) => {
+  const downloadICS = (event: { id: string; title: string; description: string; date: string; venue: string; location: string }) => {
     const startDate = new Date(event.date).toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
     const endDate = new Date(new Date(event.date).getTime() + 8 * 60 * 60 * 1000)
       .toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
