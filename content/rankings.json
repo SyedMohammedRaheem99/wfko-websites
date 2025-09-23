@@ -1,0 +1,98 @@
+{
+  "rankings": {
+    "male": [
+      {
+        "rank": 1,
+        "name": "Alexandru Popescu",
+        "country": "Romania",
+        "discipline": "Full Contact",
+        "points": 2450,
+        "wins": 28,
+        "losses": 2
+      },
+      {
+        "rank": 2,
+        "name": "James Mitchell",
+        "country": "United Kingdom",
+        "discipline": "K-1 Rules",
+        "points": 2380,
+        "wins": 25,
+        "losses": 3
+      },
+      {
+        "rank": 3,
+        "name": "Hiroshi Tanaka",
+        "country": "Japan",
+        "discipline": "Traditional Kata",
+        "points": 2340,
+        "wins": 30,
+        "losses": 1
+      },
+      {
+        "rank": 4,
+        "name": "Mohammed Al-Hassan",
+        "country": "UAE",
+        "discipline": "Points Fighting",
+        "points": 2310,
+        "wins": 22,
+        "losses": 4
+      },
+      {
+        "rank": 5,
+        "name": "Carlos Rodriguez",
+        "country": "Mexico",
+        "discipline": "Low Kick",
+        "points": 2280,
+        "wins": 26,
+        "losses": 3
+      }
+    ],
+    "female": [
+      {
+        "rank": 1,
+        "name": "Sarah Thompson",
+        "country": "United Kingdom",
+        "discipline": "Light Contact",
+        "points": 2420,
+        "wins": 24,
+        "losses": 1
+      },
+      {
+        "rank": 2,
+        "name": "Maria Ionescu",
+        "country": "Romania",
+        "discipline": "Musical Forms",
+        "points": 2390,
+        "wins": 27,
+        "losses": 2
+      },
+      {
+        "rank": 3,
+        "name": "Priya Sharma",
+        "country": "India",
+        "discipline": "Kick Light",
+        "points": 2350,
+        "wins": 23,
+        "losses": 3
+      },
+      {
+        "rank": 4,
+        "name": "Emma Johnson",
+        "country": "USA",
+        "discipline": "K-1 Light",
+        "points": 2320,
+        "wins": 21,
+        "losses": 2
+      },
+      {
+        "rank": 5,
+        "name": "Fatima Al-Zahra",
+        "country": "Lebanon",
+        "discipline": "Points Fighting",
+        "points": 2290,
+        "wins": 25,
+        "losses": 4
+      }
+    ]
+  }
+}

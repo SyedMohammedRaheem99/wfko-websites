@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --background: #0F1724;
+  --foreground: #FFFFFF;
+  --primary: #C59B3B;
+  --secondary: #D7263D;
+  --charcoal: #0F1724;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-charcoal: var(--charcoal);
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "Inter", "Poppins", sans-serif;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, rgba(15, 23, 36, 0.9) 0%, rgba(197, 155, 59, 0.1) 100%);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, var(--primary) 0%, #E6B84A 100%);
+}
+
+.red-gradient {
+  background: linear-gradient(135deg, var(--secondary) 0%, #E53E3E 100%);
+}
+
+.smooth-scroll {
+  scroll-behavior: smooth;
+}
+
+.glass-effect {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}

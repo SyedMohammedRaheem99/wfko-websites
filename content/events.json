@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "id": "world-freestyle-cup-2025",
+      "title": "World Freestyle Cup",
+      "date": "2025-10-10",
+      "location": "Bucharest, Romania",
+      "venue": "National Arena Bucharest",
+      "description": "The premier global championship bringing together the world's best freestyle kickboxers to compete across all 9 disciplines.",
+      "disciplines": ["full-contact", "low-kick", "k1-rules", "points-fighting", "light-contact", "kick-light", "k1-light", "musical-forms", "traditional-kata"],
+      "registration_url": "#register",
+      "featured": true,
+      "image": "/assets/events/world-cup-2025.jpg"
+    },
+    {
+      "id": "wfko-uk-open-2025",
+      "title": "WFKO UK Open",
+      "date": "2025-11-14",
+      "location": "London, United Kingdom",
+      "venue": "ExCeL London",
+      "description": "The annual UK Open championship featuring athletes from across Europe competing in multiple freestyle kickboxing disciplines.",
+      "disciplines": ["full-contact", "points-fighting", "light-contact", "musical-forms"],
+      "registration_url": "#register",
+      "featured": true,
+      "image": "/assets/events/uk-open-2025.jpg"
+    },
+    {
+      "id": "wfko-asia-classic-2025",
+      "title": "WFKO Asia Classic",
+      "date": "2025-12-05",
+      "location": "Tokyo, Japan",
+      "venue": "Tokyo Metropolitan Gymnasium",
+      "description": "The premier Asian championship showcasing the fastest-growing freestyle kickboxing talent from across the continent.",
+      "disciplines": ["k1-rules", "k1-light", "kick-light", "traditional-kata"],
+      "registration_url": "#register",
+      "featured": true,
+      "image": "/assets/events/asia-classic-2025.jpg"
+    }
+  ]
+}

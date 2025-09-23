@@ -1,0 +1,42 @@
+{
+  "site": {
+    "name": "WFKO",
+    "fullName": "World Freestyle Kickboxing Organization",
+    "description": "The premier global organization for Freestyle Kickboxing, featuring 9 competitive disciplines and promoting the sport worldwide.",
+    "url": "https://wfko.org",
+    "logo": "/assets/logo.svg",
+    "favicon": "/favicon.ico",
+    "colors": {
+      "primary": "#C59B3B",
+      "secondary": "#D7263D",
+      "background": "#0F1724",
+      "text": "#FFFFFF"
+    },
+    "contact": {
+      "email": "bmaa_uk@yahoo.com",
+      "phone": "+447341607795",
+      "address": "United Kingdom"
+    },
+    "social": {
+      "facebook": "https://www.facebook.com/profile.php?id=61570882408319",
+      "instagram": "https://www.instagram.com/official.wfko/profilecard/?igsh=MWh0bzA1OWc5Z2dsZA=="
+    }
+  },
+  "hero": {
+    "title": "Join the World of Freestyle Kickboxing",
+    "subtitle": "Events, Rankings & Membership",
+    "description": "Experience the energized blend of traditional and modern freestyle martial arts with WFKO's 9 competitive disciplines.",
+    "cta": "Get Started",
+    "image": "/assets/hero-bg.jpg"
+  },
+  "about": {
+    "mission": "Freestyle Kickboxing is a modern contact fighting sport created on the basis of many martial arts styles. Freestyle Kickboxing is a unique Western response to many Eastern martial arts styles.",
+    "vision": "It can be practiced at competitive or recreational level depending on the individual person who wishes to participate in Freestyle Kickboxing. The best thing is that Freestyle Kickboxing is a sport designed to improve your overall Health, Fitness, Strength, Endurance, Flexibility, and also gives you loads of Self Confidence.",
+    "values": [
+      "Excellence in martial arts training",
+      "Global community development",
+      "Health and fitness promotion",
+      "Traditional values with modern approach"
+    ]
+  }
+}

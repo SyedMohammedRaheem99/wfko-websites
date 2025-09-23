@@ -1,0 +1,84 @@
+{
+  "leadership": [
+    {
+      "name": "Brian W Beck",
+      "title": "World President",
+      "continent": "Europe",
+      "country": "United Kingdom",
+      "email": "bmaa_uk@yahoo.com",
+      "phone": "+447341607795",
+      "photo_path": "/assets/leadership/brian-beck.jpg",
+      "bio": "World President leading the global development of Freestyle Kickboxing through WFKO."
+    },
+    {
+      "name": "Adrian Dejanu",
+      "title": "World Vice President & European President",
+      "continent": "Europe",
+      "country": "Romania",
+      "email": "secretariat@frfk.ro",
+      "phone": "+40722312769",
+      "photo_path": "/assets/leadership/adrian-dejanu.jpg",
+      "bio": "Leading European development and serving as World Vice President."
+    },
+    {
+      "name": "Jeevan Jyot Kaur",
+      "title": "World Vice President",
+      "continent": "Asia",
+      "country": "India",
+      "email": "jeevanjyot.2013@gmail.com",
+      "phone": "+91838387619",
+      "photo_path": "/assets/leadership/jeevan-kaur.jpg",
+      "bio": "World Vice President representing Asian interests in WFKO."
+    },
+    {
+      "name": "Jalal Omidi Masouleh",
+      "title": "World Vice President & Asian President",
+      "continent": "Asia",
+      "country": "UAE",
+      "email": "tamiddleestmuaythai@gmail.com",
+      "phone": "+971545008740",
+      "photo_path": "/assets/leadership/jalal-masouleh.jpg",
+      "bio": "Leading Asian continental development as President and World Vice President."
+    },
+    {
+      "name": "Muhammad Aldbis",
+      "title": "World Vice President",
+      "continent": "Asia",
+      "country": "Turkey",
+      "email": "mmmdebs@gmail.com",
+      "phone": "+905318382718",
+      "photo_path": "/assets/leadership/muhammad-aldbis.jpg",
+      "bio": "World Vice President contributing to global WFKO development."
+    },
+    {
+      "name": "JD Du Plessis",
+      "title": "World Vice President & African President",
+      "continent": "Africa",
+      "country": "South Africa",
+      "email": "nova.mma.jd@gmail.com",
+      "phone": "+27787318352",
+      "photo_path": "/assets/leadership/jd-duplessis.jpg",
+      "bio": "Leading African continental development and serving as World Vice President."
+    },
+    {
+      "name": "Steve Powell",
+      "title": "National President - European Vice President",
+      "continent": "Europe",
+      "country": "England",
+      "email": "info@ekaacademy.co.uk",
+      "phone": "+447930048946",
+      "photo_path": "/assets/leadership/steve-powell.jpg",
+      "bio": "National President for England and European Vice President."
+    },
+    {
+      "name": "Jamal Ahmad Trad",
+      "title": "National President",
+      "continent": "Pan America",
+      "country": "USA",
+      "email": "jamaltrad@hotmail.com",
+      "phone": "+18185187308",
+      "photo_path": "/assets/leadership/jamal-trad.jpg",
+      "bio": "National President for the United States of America."
+    }
+  ]
+}

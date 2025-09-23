@@ -1,0 +1,76 @@
+{
+  "disciplines": [
+    {
+      "slug": "full-contact",
+      "title": "Freestyle Full Contact",
+      "category": "ring",
+      "excerpt": "A Ring Discipline that comprises of Full Powered Kicks and Punches with strength above the waist.",
+      "full_description": "Freestyle Full Contact is a Ring Discipline that comprises of Full Powered Kicks and Punches with strength above the waist. This discipline emphasizes power, technique, and controlled aggression in a ring environment.",
+      "hero_image": "/assets/pdf-images/53ykyy.jpg"
+    },
+    {
+      "slug": "low-kick",
+      "title": "Freestyle Low Kick",
+      "category": "ring",
+      "excerpt": "A fighting discipline that allows Fighters to kick and attack other opponent's thighs, with their shins with Full Power.",
+      "full_description": "Freestyle Low Kick is a fighting discipline that allows Fighters to kick and attack other opponent's thighs, with their shins with Full Power. This adds leg techniques to the arsenal of strikes.",
+      "hero_image": "/assets/pdf-images/cl5efj.jpg"
+    },
+    {
+      "slug": "k1-rules",
+      "title": "Freestyle K-1 Rules",
+      "category": "ring",
+      "excerpt": "A fighting discipline that allows fighters to attack with knee strikes and kicks to the opponent's Head, body and legs with Full Power.",
+      "full_description": "K-1 is a fighting discipline that allows fighters to attack with knee strikes and kicks to the opponent's Head, body and legs with Full Power. This represents one of the most complete striking disciplines.",
+      "hero_image": "/assets/pdf-images/yesu4f.jpg"
+    },
+    {
+      "slug": "points-fighting",
+      "title": "Freestyle Points Fighting",
+      "category": "tatami",
+      "excerpt": "A fast dynamic pace of stop and start fighting, scoring is defined by points using controlled legal Techniques, speed, agility, balance and focus.",
+      "full_description": "Freestyle Points Fighting is a fast dynamic pace of stop and start fighting, scoring is defined by points using controlled legal Techniques, speed, agility, balance and focus. This discipline emphasizes precision and technique over power.",
+      "hero_image": "/assets/pdf-images/uqaaj8.jpg"
+    },
+    {
+      "slug": "light-contact",
+      "title": "Freestyle Light Contact",
+      "category": "tatami",
+      "excerpt": "A fighting discipline where the intention is to defeat their opponent using legal techniques above the waist with reasonable power and strength.",
+      "full_description": "Freestyle Light Contact is a fighting discipline where the intention is to defeat their opponent using legal techniques above the waist with reasonable power and strength. Control and technique are emphasized over power.",
+      "hero_image": "/assets/pdf-images/0uu5wr.jpg"
+    },
+    {
+      "slug": "kick-light",
+      "title": "Freestyle Kick Light",
+      "category": "tatami",
+      "excerpt": "A fighting discipline where the intention is to defeat their opponent using legal techniques but also using kicks to the thighs with reasonable power and strength.",
+      "full_description": "Freestyle Kick Light is a fighting discipline where the intention is to defeat their opponent using legal techniques but also using kicks to the thighs with reasonable power and strength. This expands the target area while maintaining control.",
+      "hero_image": "/assets/pdf-images/s1gd1t.jpg"
+    },
+    {
+      "slug": "k1-light",
+      "title": "Freestyle K-1 Light",
+      "category": "tatami",
+      "excerpt": "A fighting discipline where fighters can use knee strikes along with kicks to the thighs with reasonable power and strength.",
+      "full_description": "Freestyle K-1Light is a fighting discipline where the intention is to defeat their opponent using legal techniques but also using kicks to the thighs with reasonable power and strength Fighters can also use knee strikes too.",
+      "hero_image": "/assets/pdf-images/yiej9c.jpg"
+    },
+    {
+      "slug": "musical-forms",
+      "title": "Musical and Creative Forms",
+      "category": "tatami",
+      "excerpt": "An imaginary fight against one or more opponents in which the competitor uses techniques coming from Oriental Martial Arts.",
+      "full_description": "Musical and Creative Forms are an imaginary fight against one or more opponents in which the competitor uses techniques coming from Oriental Martial Arts. This artistic discipline combines martial arts technique with creative expression.",
+      "hero_image": "/assets/pdf-images/rm6dfh.jpg"
+    },
+    {
+      "slug": "traditional-kata",
+      "title": "Traditional Kata",
+      "category": "tatami",
+      "excerpt": "A combination of moves and techniques performed in a specific sequence that simulates various combat scenarios.",
+      "full_description": "Traditional Karate kata is a combination of moves and techniques performed in a specific sequence that simulates various combat scenarios. Each kata has a specific theme, which includes defending against multiple opponents, using weapons, and blocking and striking techniques.",
+      "hero_image": "/assets/pdf-images/du3asn.jpg"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "news": [
+    {
+      "id": "wfko-expansion-2025",
+      "title": "WFKO Continues Global Expansion in 2025",
+      "excerpt": "With new national presidents appointed across Asia, Europe, Africa, and Pan America, WFKO strengthens its global presence.",
+      "content": "The World Freestyle Kickboxing Organization continues its remarkable growth with the appointment of dedicated national presidents across all continents. This expansion ensures better representation and development of freestyle kickboxing at the grassroots level.",
+      "date": "2025-01-15",
+      "author": "WFKO Communications",
+      "image": "/assets/news/expansion-2025.jpg",
+      "featured": true
+    },
+    {
+      "id": "9-disciplines-guide",
+      "title": "Complete Guide to WFKO's 9 Disciplines",
+      "excerpt": "From Ring Sports to Tatami disciplines, discover the full spectrum of competitive freestyle kickboxing.",
+      "content": "WFKO offers 9 competitive disciplines divided into Ring Sports (Full Contact, Low Kick, K-1 Rules) and Tatami Sports (Points Fighting, Light Contact, Kick Light, K-1 Light, Musical Forms, Traditional Kata). Each discipline offers unique challenges and opportunities for athletes.",
+      "date": "2025-02-01",
+      "author": "Technical Committee",
+      "image": "/assets/news/disciplines-guide.jpg",
+      "featured": true
+    },
+    {
+      "id": "championship-series-announced",
+      "title": "2025 Championship Series Announced",
+      "excerpt": "Three major championships scheduled across three continents, starting with the World Freestyle Cup in Bucharest.",
+      "content": "WFKO is excited to announce the 2025 Championship Series featuring the World Freestyle Cup in Bucharest, WFKO UK Open in London, and WFKO Asia Classic in Tokyo. These events will showcase the best athletes from around the world.",
+      "date": "2025-03-01",
+      "author": "Events Committee",
+      "image": "/assets/news/championship-series.jpg",
+      "featured": false
+    }
+  ]
+}
