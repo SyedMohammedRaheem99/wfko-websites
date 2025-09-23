@@ -272,6 +272,6 @@ For technical support or questions about this implementation:
 
 ---
 
-**Built with ❤️ by MiniMax Agent**
+**Built with ❤️ by Mohammed Raheem**
 
 *This is a demo implementation showcasing WFKO's digital presence. All content is structured for easy backend integration and content management.*
